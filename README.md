@@ -34,7 +34,7 @@ specification.
 
 ## Project files
 
-- `src/ST3131_Assignment_2.ipynb`: complete analysis
+- `src/hdb-resale-price-prediction.ipynb`: complete analysis
 - `report/report.pdf`: written report
 - `data/`: training and test datasets
 - `requirements.txt`: Python dependencies
