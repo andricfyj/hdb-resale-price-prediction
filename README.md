@@ -48,7 +48,7 @@ python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 cd src
-jupyter notebook ST3131_Assignment_2.ipynb
+jupyter notebook hdb-resale-price-prediction.ipynb
 ```
 
 Run the notebook from top to bottom.
